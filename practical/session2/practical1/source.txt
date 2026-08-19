@@ -1,0 +1,1 @@
+A shell is a command-line user interface that interprets user inputs, while system calls are programmatic request boundaries that allow user-space applications to safely access core kernel and hardware services. Together, they form the interactive and functional bridge between user applications and the operating system.
